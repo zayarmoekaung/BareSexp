@@ -1,0 +1,17 @@
+[
+  {"input": "Do not delete files older than 7 days", "expected": "do-not-delete-files-older-than-7-days"},
+  {"input": "Search for flights from Yangon to Bangkok on December 20 that cost less than 150 dollars", "expected": "search-flights-yangon-bangkok-december-20-cost-less-than-150-dollars"},
+  {"input": "In order to answer the question, you will need to look at the documentation for version 2.3 of the API", "expected": "answer-question-need-look-at-documentation-version-2.3-api"},
+  {"input": "Make sure to cite at least two sources for every claim that you make in the answer", "expected": "cite-at-least-two-sources-every-claim-make-answer"},
+  {"input": "Summarize the report in 5 bullet points", "expected": "summarize-report-5-bullet-points"},
+  {"input": "Keep spending under 50% of the budget", "expected": "keep-spending-under-50%-budget"},
+  {"input": "Don't include personal information", "expected": "do-not-include-personal-information"},
+  {"input": "You can't skip step 3", "expected": "not-skip-step-3"},
+  {"input": "We won’t retry failed jobs", "expected": "not-retry-failed-jobs"},
+  {"input": "Never send emails without approval", "expected": "never-send-emails-without-approval"},
+  {"input": "Check the user's user-relevant facts", "expected": "check-user-user-relevant-facts"},
+  {"input": "Research and summarize the latest news about AI agents and tools for this week", "expected": "research-summarize-news-ai-agents-tools-week"},
+  {"input": "Use it", "expected": "use-it"},
+  {"input": "", "expected": "desc"},
+  {"input": "!!! ???", "expected": "desc"}
+]
