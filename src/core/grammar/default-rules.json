@@ -203,6 +203,7 @@
   },
   {
     "id": "vrb-002",
+    "enabled": false,
     "priority": 14,
     "pattern": "\\b(\\w+)(?:ed|tion|sion|ment)\\b",
     "category": "verb-form",
